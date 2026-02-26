@@ -1,0 +1,10 @@
+POST http://localhost:8081/weather/add
+Content-Type: application/json
+
+{
+  "date": "2023-05-10",
+  "temperature": 35.5,
+  "humidity": 60,
+  "pressure": 1012,
+  "condition": "Sunny"
+}
